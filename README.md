@@ -270,3 +270,16 @@ This repository is completely free, open-source (MIT), and built with zero runti
   <br /><br />
   <sub>Every coffee directly supports new CRO playbooks, linter benchmarks, and multi-agent adapters.</sub>
 </div>
+## Support This Open-Source Suite
+
+If **`growth-diff-engine`** (alongside `competitor-xray` and `cro-content-writer`) helps your team ship faster conversion upgrades, consider supporting ongoing open-source tooling:
+
+<a href="https://buymeacoffee.com/saimrohe20w">
+  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Open_Source-DC2626?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" />
+</a>
+
+---
+
+<div align="center">
+Built under the <a href="LICENSE">MIT License</a> by <a href="https://github.com/saimrohe11">saimrohe11</a> · Pillar 3 of the 3-Repo AI Growth Suite (<a href="https://github.com/saimrohe11/cro-content-writer">cro-content-writer</a> + <a href="https://github.com/saimrohe11/competitor-xray">competitor-xray</a> + <strong>growth-diff-engine</strong>)
+</div>
