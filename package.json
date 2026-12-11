@@ -1,0 +1,47 @@
+{
+  "name": "cro-content-writer",
+  "version": "1.0.0",
+  "description": "Empirical CRO copywriting Agent Skill, 9 practitioner field manuals, and zero-dependency 0-100 copy linter for Claude Code, Google Antigravity, Cursor, and Codex.",
+  "type": "module",
+  "bin": {
+    "cro-content-writer": "./bin/cli.mjs",
+    "cro-lint": "./scripts/cro-lint.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "lint:copy": "node scripts/cro-lint.mjs",
+    "validate": "node scripts/validate-skill.mjs",
+    "sync": "node scripts/sync-adapters.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "cro",
+    "conversion-rate-optimization",
+    "copywriting",
+    "claude-code",
+    "antigravity",
+    "agent-skills",
+    "meclabs",
+    "ab-testing"
+  ],
+  "author": "Kordix Global",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kordix-global/cro-content-writer.git"
+  },
+  "files": [
+    "assets/",
+    "bin/",
+    "evals/",
+    "examples/",
+    "scripts/",
+    "skills/",
+    "AGENTS.md",
+    "LICENSE",
+    "README.md",
+    "install.sh"
+  ]
+}

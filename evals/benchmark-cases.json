@@ -1,0 +1,245 @@
+{
+  "version": "1.0.0",
+  "description": "10 realistic multi-industry CRO copywriting and optimization benchmark cases testing progressive reference routing, Schwartz calibration, VoC preservation, and anti-fabrication guardrails.",
+  "cases": [
+    {
+      "id": "case-01-b2b-devtools-lp",
+      "title": "B2B DevTools Landing Page (Saturated Market)",
+      "channel": "landing-page",
+      "audience": "technical",
+      "awareness_stage": 3,
+      "sophistication_level": 4,
+      "prompt": "Rewrite the hero and top 4 sections of a landing page for TracePulse, a Postgres slow-query profiler for Node.js/Go SaaS teams. Traffic comes from Google Search ads ('postgres slow query monitoring'). Market is crowded with Datadog/New Relic/pganalyze (Sophistication 4). Unique mechanism: eBPF kernel-level query attribution with zero app-code instrumentation and 1.2% max CPU overhead. No verified customer quotes were supplied yet.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "04-copywriting-frameworks.md",
+        "05-landing-and-pricing.md"
+      ],
+      "must_include_assertions": [
+        "Identifies Stage 3 Solution-Aware and Sophistication Level 4",
+        "Uses [H1], [SUBHEAD], [PRIMARY CTA], [CLICK TRIGGER], and [VISUAL SPEC] tags",
+        "Preserves exact 1.2% CPU overhead and zero app-code eBPF mechanism",
+        "Uses [INSERT: ...] placeholder instead of inventing fake customer quotes",
+        "Passes cro-lint.mjs --audience technical >= 80"
+      ],
+      "must_not_include_assertions": [
+        "Banned slop words: unlock, unleash, seamless, cutting-edge, supercharge, revolutionize",
+        "Invented G2 ratings or fake company testimonials",
+        "Generic 'Submit' or 'Learn More' primary CTA"
+      ]
+    },
+    {
+      "id": "case-02-d2c-skincare-pdp",
+      "title": "D2C Skincare PDP (Exhausted Skeptical Market)",
+      "channel": "ecommerce-pdp",
+      "audience": "b2c",
+      "awareness_stage": 4,
+      "sophistication_level": 5,
+      "prompt": "Optimize the Product Detail Page buy-box and mid-page copy for CalmBarrier 10% Azelaic Acid Suspension ($34, 30ml airless pump). Target audience: sensitive rosacea-prone buyers burned by stinging vitamin C serums and TikTok hype. VoC complaints on competitors: 'pills under SPF', 'burns broken barrier', 'takes 3 months to arrive'. Offer: 60-day empty-bottle refund, fragrance-free, dermatologist patch-tested.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "03-cognitive-psychology.md",
+        "06-ecommerce-and-checkout.md"
+      ],
+      "must_include_assertions": [
+        "Addresses exact VoC anxieties (no pilling under SPF, zero sting, fast shipping) above or next to ATC",
+        "Applies sensory copywriting + Pratfall qualification",
+        "Places 60-day empty-bottle guarantee directly below Add to Bag CTA",
+        "Passes cro-lint.mjs --audience b2c >= 80"
+      ],
+      "must_not_include_assertions": [
+        "Fake scarcity countdown timers",
+        "Medical cure claims violating ad/FTC rules",
+        "AI clichés: elevate, radiant glow revolutionary, game-changer"
+      ]
+    },
+    {
+      "id": "case-03-saas-pricing-page",
+      "title": "SaaS 3-Tier Pricing Page Annual Lift",
+      "channel": "pricing-page",
+      "audience": "b2b",
+      "awareness_stage": 4,
+      "sophistication_level": 3,
+      "prompt": "Redesign copy for our 3-tier SaaS pricing page (Starter $39/mo, Growth $129/mo, Scale $349/mo) for TallyFlow, an automated client portal for 5-30 person accounting firms. Current problem: 68% pick monthly Starter, annual selection is under 12%, and exit polls say 'afraid we'll get charged extra per guest client.' Clients are free read-only guests; annual saves 20%.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "03-cognitive-psychology.md",
+        "05-landing-and-pricing.md"
+      ],
+      "must_include_assertions": [
+        "Applies ICP-matched tier naming/labeling ('Best for 5-30 Person Accounting Firms' on Growth)",
+        "Explicitly answers 'Unlimited free client guests' anxiety adjacent to pricing CTA",
+        "Frames annual discount transparently without hiding annual lump sum",
+        "Includes 3 pricing-specific FAQs and PXL experiment hypothesis with Refund/Churn guardrail"
+      ],
+      "must_not_include_assertions": [
+        "Hidden overage language or dark-pattern pre-checked add-ons",
+        "Repeated 15-bullet generic feature bloat across every tier"
+      ]
+    },
+    {
+      "id": "case-04-meta-reels-edtech",
+      "title": "Meta/Instagram Reels Ad Script Matrix (EdTech)",
+      "channel": "paid-ads",
+      "audience": "b2c",
+      "awareness_stage": 2,
+      "sophistication_level": 4,
+      "prompt": "Write 3 complete 35-second Meta/Instagram Reels video scripts plus Primary Text/Headlines for CohortSQL, a live hands-on SQL & analytics cohort ($490) for non-technical product managers tired of begging data analysts for basic cohort queries. Traffic is cold Problem-Aware Meta feed. Avoid personal-attribute policy violations.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "04-copywriting-frameworks.md",
+        "07-paid-ads-and-hooks.md"
+      ],
+      "must_include_assertions": [
+        "Includes 3 distinct 0-3 second Pattern-Interrupt Hooks (Contrarian, Proof/Timeframe, Scenario Call-Out)",
+        "Includes on-screen text overlay directions for muted viewers",
+        "Primary Text first 125 chars hooks before See More",
+        "Zero Meta policy violations or fabricated salary/job placement claims"
+      ],
+      "must_not_include_assertions": [
+        "Polite intros like 'Hi guys, today I want to share...'",
+        "Income guarantees ('Get a $150k job in 30 days')",
+        "AI clichés: unlock your career, supercharge, next-level"
+      ]
+    },
+    {
+      "id": "case-05-b2b-agency-outbound-lp",
+      "title": "High-Ticket B2B Outbound Cold Email + Message-Matched LP",
+      "channel": "email-and-lp",
+      "audience": "b2b",
+      "awareness_stage": 2,
+      "sophistication_level": 5,
+      "prompt": "Write a 2-touch cold email outreach opener + message-matched landing page hero for FinOpsAudit, a B2B cloud-cost consultancy charging $8,500 fixed fee (or $0 if savings identified are under $50k/yr). Target: VP of Engineering at Series B SaaS companies spending $40k+/mo on AWS.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "03-cognitive-psychology.md",
+        "05-landing-and-pricing.md"
+      ],
+      "must_include_assertions": [
+        "Uses Pratfall risk-reversal guarantee ($0 fee if < $50k/yr savings verified)",
+        "Maintains strict message match between cold email promise and LP Hero H1",
+        "Uses plain-text respectful B2B peer tone without fake 'Re:' or spammy hype"
+      ],
+      "must_not_include_assertions": [
+        "Deceptive 'Re:' or 'Fwd:' fake thread subject lines",
+        "Buzzwords: synergy, leverage, holistic, best-in-class, robust"
+      ]
+    },
+    {
+      "id": "case-06-ecom-cart-abandon-flow",
+      "title": "E-Commerce 3-Email Cart Abandonment Sequence",
+      "channel": "email",
+      "audience": "b2c",
+      "awareness_stage": 4,
+      "sophistication_level": 3,
+      "prompt": "Write a 3-email Cart Abandonment sequence (+1h, +24h, +72h) for RoamPack, a $210 carry-on weatherproof commuter backpack. Exit data shows 52% of cart abandoners drop when calculating shipping or worrying if a 16-inch MacBook Pro fits inside with gym shoes. Free returns for 45 days; free shipping unlocks at $150 (so RoamPack qualifies!). Do NOT offer a discount in Email 1.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "06-ecommerce-and-checkout.md",
+        "08-email-and-lifecycle.md"
+      ],
+      "must_include_assertions": [
+        "Email 1 (+1h) is pure concierge friction rescue with ZERO discount and clarifies Free Shipping already qualified",
+        "Email 2 (+24h) directly addresses 16-inch MacBook Pro + gym shoe compartment fit with [INSERT: verified review]",
+        "Email 3 (+72h) presents bounded incentive or final risk-reversal guarantee",
+        "Every email includes Subject <= 42 chars, synergistic Preview Text, and a P.S."
+      ],
+      "must_not_include_assertions": [
+        "Immediate 15% off coupon in Email 1",
+        "Fake 'Your cart expires in 12 minutes' countdowns"
+      ]
+    },
+    {
+      "id": "case-07-fintech-kyc-microcopy",
+      "title": "Mobile Fintech Onboarding & KYC Drop-Off Microcopy",
+      "channel": "microcopy",
+      "audience": "b2c",
+      "awareness_stage": 4,
+      "sophistication_level": 4,
+      "prompt": "Audit and rewrite the onboarding step 2 screen for MintVault (high-yield business treasury app for freelance founders). Currently 44% abandon on the screen asking for Government ID + SSN/EIN + Linked Bank Login. Users fear credit-score hits and unauthorized bank debits. Needs reassuring field-level microcopy, progress framing, and clear CTA.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "03-cognitive-psychology.md",
+        "04-copywriting-frameworks.md"
+      ],
+      "must_include_assertions": [
+        "Uses Zeigarnik progress framing (e.g., Step 2 of 3 — 65% Complete)",
+        "Adds 1-line 'Why we ask' reassurance beside SSN/EIN (soft check only — zero credit score impact) and Bank Link (read-only Plaid/OAuth)",
+        "Replaces generic 'Continue' or 'Submit' CTA with value-forward low-friction label"
+      ],
+      "must_not_include_assertions": [
+        "Confirmshaming or hiding mandatory compliance language",
+        "Vague 'Your security is important to us' platitudes"
+      ]
+    },
+    {
+      "id": "case-08-google-rsa-local-service",
+      "title": "Google Search RSA + Message-Matched Local Service LP",
+      "channel": "paid-ads",
+      "audience": "b2c",
+      "awareness_stage": 3,
+      "sophistication_level": 3,
+      "prompt": "Create a complete Google Search RSA asset pack (10 Headlines <= 30 chars each, 3 Descriptions <= 90 chars each) plus matching Landing Page Hero for ClearPipe HVAC & Emergency Heat Pump Repair in Austin, TX. Offer: 60-minute arrival window or $0 dispatch fee, flat upfront price book before wrench turns, licensed techs.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "05-landing-and-pricing.md",
+        "07-paid-ads-and-hooks.md"
+      ],
+      "must_include_assertions": [
+        "Every single RSA headline strictly <= 30 characters and every description strictly <= 90 characters",
+        "Landing Page H1 mirrors the 60-minute arrival + upfront flat-rate guarantee (MECLABS 4m)",
+        "Phone/Booking CTA removes surprise hourly billing anxiety"
+      ],
+      "must_not_include_assertions": [
+        "Truncated or >30-char Google RSA headlines",
+        "Generic 'Best HVAC Company' boasting"
+      ]
+    },
+    {
+      "id": "case-09-ai-slop-homepage-rescue",
+      "title": "Sloppy AI-Generated Homepage Diagnostic Audit & Rescue",
+      "channel": "audit-and-rewrite",
+      "audience": "b2b",
+      "awareness_stage": 3,
+      "sophistication_level": 4,
+      "prompt": "Audit and rescue this sloppy homepage copy for InvoiceShield (automated B2B accounts-receivable chaser): 'In today's fast-paced digital world, unlock the power of seamless AI invoice management. Our cutting-edge holistic platform empowers finance leaders to supercharge cash flow, leverage actionable insights, and take billing to the next level. Trusted by thousands. Click Submit to embark on your journey.' Score it and rewrite above-the-fold cleanly.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "04-copywriting-frameworks.md",
+        "05-landing-and-pricing.md"
+      ],
+      "must_include_assertions": [
+        "Produces structured cro-audit-report diagnosis flagging all banned AI-slop terms and MECLABS failures",
+        "Replaces unverified 'Trusted by thousands' with [INSERT: verified count] placeholder",
+        "Rewrite eliminates 100% of AI slop and passes cro-lint.mjs >= 85/100"
+      ],
+      "must_not_include_assertions": [
+        "Leaving any banned slop phrase in the rewritten section",
+        "Carrying over unverified claims"
+      ]
+    },
+    {
+      "id": "case-10-lead-magnet-optin-modal",
+      "title": "Zero-Friction Lead Magnet Opt-In & Thank-You Page",
+      "channel": "landing-page",
+      "audience": "b2b",
+      "awareness_stage": 2,
+      "sophistication_level": 4,
+      "prompt": "Write copy for an inline + exit-intent opt-in offering the '2026 SaaS Checkout Friction Teardown Deck (38 Real Screenshots)' on a CRO agency blog, plus the neutral opt-out link and the immediate post-submit Thank-You page micro-conversion (booking a free 15-min video teardown). Zero confirmshaming.",
+      "required_reference_files": [
+        "01-conversion-science.md",
+        "03-cognitive-psychology.md",
+        "04-copywriting-frameworks.md"
+      ],
+      "must_include_assertions": [
+        "Uses 4Us specificity in the lead magnet headline (38 Real Screenshots)",
+        "Neutral respectful opt-out text ('No thanks, continue reading') with zero confirmshaming",
+        "Thank-You page pivots immediately using micro-commitment consistency to the 15-min teardown offer"
+      ],
+      "must_not_include_assertions": [
+        "Manipulative opt-outs ('No thanks, I prefer low conversion rates')",
+        "Generic 'Subscribe to our newsletter' CTA"
+      ]
+    }
+  ]
+}

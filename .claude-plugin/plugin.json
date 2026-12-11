@@ -1,0 +1,22 @@
+{
+  "name": "cro-content-writer",
+  "version": "1.0.0",
+  "description": "Empirical conversion copywriting skill, 9 CRO field manuals, 4 designer/growth templates, and zero-dependency copy linter (cro-lint.mjs) grounded in MECLABS, Schwartz Awareness, CXL ResearchXL, and PXL A/B testing.",
+  "author": {
+    "name": "Kordix Global",
+    "url": "https://github.com/kordix-global/cro-content-writer"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kordix-global/cro-content-writer",
+  "keywords": [
+    "cro",
+    "conversion-rate-optimization",
+    "copywriting",
+    "landing-page",
+    "ab-testing",
+    "meclabs",
+    "claude-code-skill",
+    "antigravity"
+  ],
+  "skills": "./skills/"
+}

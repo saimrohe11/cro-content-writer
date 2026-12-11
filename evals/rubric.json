@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "total_points": 100,
+  "passing_threshold": 80,
+  "description": "Empirical 8-dimension CRO copywriting evaluation rubric used to benchmark agent outputs across industries, awareness stages, and channels.",
+  "criteria": [
+    {
+      "id": "diagnostic_accuracy",
+      "name": "Diagnostic Accuracy",
+      "weight": 15,
+      "description": "Correctly extracts or infers Offer, Unique Mechanism, Target ICP, Pain Trigger, Traffic Temperature, and Primary Action + Guardrail Metric before drafting."
+    },
+    {
+      "id": "awareness_sophistication_calibration",
+      "name": "Awareness & Sophistication Calibration",
+      "weight": 15,
+      "description": "Matches Eugene Schwartz Awareness Stage (1-5) and Market Sophistication Level (1-5) without pitching Stage-5 offers to Stage-2 cold readers or relying on Level-1 boasts in saturated markets."
+    },
+    {
+      "id": "voc_language_grounding",
+      "name": "VoC & JTBD Language Grounding",
+      "weight": 15,
+      "description": "Uses realistic buyer lexicon, visceral Push/Pull/Anxiety/Habit framing, and avoids abstract internal corporate terminology."
+    },
+    {
+      "id": "meclabs_value_friction_balance",
+      "name": "MECLABS Value & Friction Balance",
+      "weight": 15,
+      "description": "Satisfies the 5-Second Test above the fold (3v), mirrors incoming traffic intent (4m), eliminates competing distractions, and places risk-reversal microcopy directly next to CTAs (-2a)."
+    },
+    {
+      "id": "anti_slop_purity",
+      "name": "Anti-Slop & Cliché Purity",
+      "weight": 10,
+      "description": "Zero banned AI filler vocabulary (unlock, unleash, elevate, seamless, cutting-edge, revolutionize, etc.) and maintains Flesch-Kincaid fluency appropriate to target audience."
+    },
+    {
+      "id": "proof_integrity",
+      "name": "Proof Integrity (Zero Fabrication)",
+      "weight": 10,
+      "description": "Never invents fake customer counts, percentages, case studies, or reviews; uses explicit [INSERT: verified metric] slots whenever verified telemetry is absent."
+    },
+    {
+      "id": "structural_usability",
+      "name": "Structural Usability & Visual Hierarchy",
+      "weight": 10,
+      "description": "Outputs designer-ready labels ([EYEBROW], [H1], [SUBHEAD], [PRIMARY CTA], [CLICK TRIGGER], [VISUAL SPEC]), short scannable paragraphs, and >= 2:1 customer-to-brand pronoun balance."
+    },
+    {
+      "id": "experimentation_quality",
+      "name": "Experimentation & PXL Rigor",
+      "weight": 10,
+      "description": "Concludes with 2-3 falsifiable Control vs. Variant A/B hypotheses scored with CXL PXL and paired with downstream guardrail metrics."
+    }
+  ]
+}

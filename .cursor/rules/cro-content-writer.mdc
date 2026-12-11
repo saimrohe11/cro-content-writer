@@ -1,0 +1,19 @@
+---
+description: Empirical CRO copywriting protocol using MECLABS, Schwartz Awareness, CXL ResearchXL VoC, Anti-Slop guardrails, and deterministic cro-lint.mjs verification.
+globs:
+  - "**/*.md"
+  - "**/*.mdx"
+  - "**/*.html"
+  - "**/copy/**"
+  - "**/pages/**"
+alwaysApply: false
+---
+
+# CRO Content Writer (Cursor Adapter)
+
+Follow the canonical conversion copywriting protocol at `skills/cro-content-writer/SKILL.md`:
+
+1. **Diagnostic Lock First:** Before writing copy, identify Offer/Mechanism, ICP/Pain, Schwartz Awareness Stage (1–5), Market Sophistication (1–5), Traffic Source, and Primary Action + Guardrail Metric.
+2. **Progressive Disclosure:** Load only the 1–3 matching manuals in `skills/cro-content-writer/references/` (`01` through `09`) and matching template in `skills/cro-content-writer/templates/`.
+3. **Anti-Slop & Truthfulness:** Never fabricate statistics or reviews (use `[INSERT: verified metric]` slots). Ban AI clichés (`unlock`, `unleash`, `elevate`, `seamless`, `game-changer`, `supercharge`, `revolutionize`, `cutting-edge`, `next-level`).
+4. **Quality Gate:** Run `node scripts/cro-lint.mjs <file> --min-score 80` and iterate until scoring >= 80/100 before delivering final copy.

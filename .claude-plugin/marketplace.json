@@ -1,0 +1,27 @@
+{
+  "name": "cro-content-writer-marketplace",
+  "owner": {
+    "name": "Kordix Global",
+    "url": "https://github.com/kordix-global/cro-content-writer"
+  },
+  "metadata": {
+    "description": "Official plugin catalog entry for the cro-content-writer empirical CRO skill and zero-dependency linter.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cro-content-writer",
+      "source": "./",
+      "description": "Empirical CRO copywriting protocol, 9 specialized reference playbooks, 4 templates, and deterministic 0-100 copy scorer CLI.",
+      "version": "1.0.0",
+      "category": "marketing-cro",
+      "tags": [
+        "cro",
+        "copywriting",
+        "conversion",
+        "growth",
+        "ab-testing"
+      ]
+    }
+  ]
+}
